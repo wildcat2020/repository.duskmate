@@ -244,7 +244,6 @@ v1.3.2 (2026-11-01)
         </assets>
     </extension>
 </addon>
-﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="script.duskmate.backup"
     name="Duskmate Backup" version="0.1.2" provider-name="Duskmate; based on robweber/xbmcbackup">
   <requires>

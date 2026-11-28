@@ -64,7 +64,10 @@ def sha256(path):
 def build_index(addons, channel_dir):
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<addons>']
     for source in addons:
-        addon_xml = (source / 'addon.xml').read_text(encoding='utf-8').strip()
+        # Some upstream-tracking add-ons retain an UTF-8 BOM. It is valid at the
+        # start of their standalone addon.xml, but must not be embedded between
+        # entries in the combined repository index.
+        addon_xml = (source / 'addon.xml').read_text(encoding='utf-8-sig').strip()
         if addon_xml.startswith('<?xml'):
             addon_xml = addon_xml.split('?>', 1)[1].lstrip()
         xml.append(addon_xml)
