@@ -78,9 +78,9 @@ def build_index(addons, channel_dir):
     sha256(channel_dir / 'addons.xml.gz')
 
 
-def build(root, installer, helper, trakt, upnext, providers, skin, dependencies, output):
+def build(root, installer, helper, trakt, upnext, backup, providers, skin, dependencies, output):
     repository = root / 'repository.duskmate'
-    addons = (repository, installer, helper, trakt, upnext, *providers, skin, *dependencies)
+    addons = (repository, installer, helper, trakt, upnext, backup, *providers, skin, *dependencies)
     if output.exists():
         shutil.rmtree(output)
     output.mkdir(parents=True)
@@ -127,6 +127,7 @@ def main():
     parser.add_argument('--helper', type=Path, required=True)
     parser.add_argument('--trakt', type=Path, required=True)
     parser.add_argument('--upnext', type=Path, required=True)
+    parser.add_argument('--backup', type=Path, required=True)
     parser.add_argument('--provider', type=Path, action='append', default=[])
     parser.add_argument('--skin', type=Path, required=True)
     parser.add_argument('--dependency', type=Path, action='append', default=[])
@@ -138,6 +139,7 @@ def main():
         args.helper.resolve(),
         args.trakt.resolve(),
         args.upnext.resolve(),
+        args.backup.resolve(),
         tuple(path.resolve() for path in args.provider),
         args.skin.resolve(),
         tuple(path.resolve() for path in args.dependency),
