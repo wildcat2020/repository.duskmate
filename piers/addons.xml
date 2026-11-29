@@ -245,7 +245,7 @@ v1.3.2 (2026-11-01)
     </extension>
 </addon>
 <addon id="script.duskmate.backup"
-    name="Duskmate Backup" version="0.1.2" provider-name="Duskmate; based on robweber/xbmcbackup">
+    name="Duskmate Backup" version="0.1.3" provider-name="Duskmate; based on robweber/xbmcbackup">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="script.module.dateutil" version="2.8.0" />
@@ -343,7 +343,7 @@ Encrypted device move and full Kodi recovery through the Duskmate service.
     <description lang="zh_CN">你是否经常折腾你的 Kodi，因而希望能够有个备份？现在可以通过简单点击来实现。你可以把资料库、播放列表、缩略图、插件和其他配置细节导出到 Kodi 可以写入的任意位置或 Dropgox 云存储空间。备份可以按需运行或通过计划任务执行。 </description>
   </extension>
 </addon>
-<addon id="script.module.duskmate.sync.kodi" version="1.1.7.2" name="Duskmate Sync - Kodi" provider-name="jurialmunkey / Duskmate">
+<addon id="script.module.duskmate.sync.gemini" version="1.0.3.2" name="Duskmate Sync - Gemini" provider-name="jurialmunkey / Duskmate">
     <requires>
         <import addon="xbmc.python" version="3.0.1"/>
         <import addon="script.module.duskmate.common" version="0.2.39.1"/>
@@ -352,55 +352,15 @@ Encrypted device move and full Kodi recovery through the Duskmate service.
     <extension point="xbmc.python.script" library="resources/script.py"/>
     <extension point="xbmc.python.module" library="resources/lib"/>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">Kodi library sync provider for Duskmate</summary>
-        <description lang="en_GB">Collection, history, playback progress, watched actions and scrobbling using the local Kodi video library, with separate local history/progress for non-library items and a local watchlist.</description>
+        <summary lang="en_GB">Gemini movie and TV recommendations for Duskmate</summary>
+        <description lang="en_GB">Gemini movie and TV recommendations, API access and settings for the Duskmate helper.</description>
         <platform>all</platform>
         <license>GPL-3.0-or-later</license>
         <assets>
             <icon>resources/icon.png</icon>
             <fanart>resources/fanart.jpg</fanart>
         </assets>
-        <source>https://github.com/wildcat2020/script.module.duskmate.sync.kodi</source>
-    </extension>
-</addon>
-<addon id="script.module.duskmate.sync.mdblist" version="1.1.4.2" name="Duskmate Sync - MDbList" provider-name="jurialmunkey / Duskmate">
-    <requires>
-        <import addon="xbmc.python" version="3.0.1"/>
-        <import addon="script.module.duskmate.common" version="0.2.39.1"/>
-        <import addon="plugin.video.duskmate" version="6.21.5.7"/>
-    </requires>
-    <extension point="xbmc.python.script" library="resources/script.py"/>
-    <extension point="xbmc.python.module" library="resources/lib"/>
-    <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">MDbList sync provider for Duskmate</summary>
-        <description lang="en_GB">MDbList API access, account settings, data sync, static-list actions, scrobbling, list directories, ratings and monitored lists for the Duskmate helper.</description>
-        <platform>all</platform>
-        <license>GPL-3.0-or-later</license>
-        <assets>
-            <icon>resources/icon.png</icon>
-            <fanart>resources/fanart.jpg</fanart>
-        </assets>
-        <source>https://github.com/wildcat2020/script.module.duskmate.sync.mdblist</source>
-    </extension>
-</addon>
-<addon id="script.module.duskmate.sync.tvdb" version="1.0.3.2" name="Duskmate Sync - TVDb" provider-name="jurialmunkey / Duskmate">
-    <requires>
-        <import addon="xbmc.python" version="3.0.1"/>
-        <import addon="script.module.duskmate.common" version="0.2.39.1"/>
-        <import addon="plugin.video.duskmate" version="6.21.5.7"/>
-    </requires>
-    <extension point="xbmc.python.script" library="resources/script.py"/>
-    <extension point="xbmc.python.module" library="resources/lib"/>
-    <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">TVDb awards and genre browsing for Duskmate</summary>
-        <description lang="en_GB">TVDb awards and genre browsing, API access and settings for the Duskmate helper.</description>
-        <platform>all</platform>
-        <license>GPL-3.0-or-later</license>
-        <assets>
-            <icon>resources/icon.png</icon>
-            <fanart>resources/fanart.jpg</fanart>
-        </assets>
-        <source>https://github.com/wildcat2020/script.module.duskmate.sync.tvdb</source>
+        <source>https://github.com/wildcat2020/script.module.duskmate.sync.gemini</source>
     </extension>
 </addon>
 <addon id="skin.duskmate" version="0.3.8" name="Duskmate" provider-name="Duskmate (based on Estuary by phil65, Ichabod Fletchman)">
@@ -589,6 +549,25 @@ Encrypted device move and full Kodi recovery through the Duskmate service.
 		<disclaimer lang="zh_TW">Estuary 是 Kodi 預設的佈景主題，移除它可能會造成問題</disclaimer>
 	</extension>
 </addon>
+<addon id="script.module.duskmate.common" name="Duskmate Common" provider-name="Duskmate / jurialmunkey" version="0.2.39.2">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+    <import addon="script.module.requests" version="2.9.1"/>
+    <import addon="script.module.duskmate.infotagger" version="0.1.0.2" />
+  </requires>
+  <extension point="xbmc.python.module" library="resources/modules" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Shared Python support for Duskmate Kodi add-ons</summary>
+    <description lang="en_GB">Duskmate-maintained fork of jurialmunkey common. Provides shared Python support required by Duskmate Media Helper.</description>
+    <license>GPL-3.0-or-later</license>
+    <website>https://github.com/wildcat2020/script.module.duskmate.common</website>
+    <source>https://github.com/wildcat2020/script.module.duskmate.common</source>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+  </extension>
+</addon>
 <addon id="script.module.duskmate.infotagger" name="Duskmate InfoTagger" provider-name="Duskmate / jurialmunkey" version="0.1.0.2">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
@@ -608,23 +587,64 @@ Encrypted device move and full Kodi recovery through the Duskmate service.
   </extension>
 
 </addon>
-<addon id="script.module.duskmate.common" name="Duskmate Common" provider-name="Duskmate / jurialmunkey" version="0.2.39.2">
-  <requires>
-    <import addon="xbmc.python" version="3.0.1"/>
-    <import addon="script.module.requests" version="2.9.1"/>
-    <import addon="script.module.duskmate.infotagger" version="0.1.0.2" />
-  </requires>
-  <extension point="xbmc.python.module" library="resources/modules" />
-  <extension point="xbmc.addon.metadata">
-    <summary lang="en_GB">Shared Python support for Duskmate Kodi add-ons</summary>
-    <description lang="en_GB">Duskmate-maintained fork of jurialmunkey common. Provides shared Python support required by Duskmate Media Helper.</description>
-    <license>GPL-3.0-or-later</license>
-    <website>https://github.com/wildcat2020/script.module.duskmate.common</website>
-    <source>https://github.com/wildcat2020/script.module.duskmate.common</source>
+<addon id="script.module.duskmate.sync.kodi" version="1.1.7.2" name="Duskmate Sync - Kodi" provider-name="jurialmunkey / Duskmate">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+        <import addon="script.module.duskmate.common" version="0.2.39.1"/>
+        <import addon="plugin.video.duskmate" version="6.21.5.7"/>
+    </requires>
+    <extension point="xbmc.python.script" library="resources/script.py"/>
+    <extension point="xbmc.python.module" library="resources/lib"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Kodi library sync provider for Duskmate</summary>
+        <description lang="en_GB">Collection, history, playback progress, watched actions and scrobbling using the local Kodi video library, with separate local history/progress for non-library items and a local watchlist.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
         <assets>
-            <icon>icon.png</icon>
-            <fanart>fanart.jpg</fanart>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
         </assets>
-  </extension>
+        <source>https://github.com/wildcat2020/script.module.duskmate.sync.kodi</source>
+    </extension>
+</addon>
+<addon id="script.module.duskmate.sync.mdblist" version="1.1.4.2" name="Duskmate Sync - MDbList" provider-name="jurialmunkey / Duskmate">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+        <import addon="script.module.duskmate.common" version="0.2.39.1"/>
+        <import addon="plugin.video.duskmate" version="6.21.5.7"/>
+    </requires>
+    <extension point="xbmc.python.script" library="resources/script.py"/>
+    <extension point="xbmc.python.module" library="resources/lib"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">MDbList sync provider for Duskmate</summary>
+        <description lang="en_GB">MDbList API access, account settings, data sync, static-list actions, scrobbling, list directories, ratings and monitored lists for the Duskmate helper.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+        <source>https://github.com/wildcat2020/script.module.duskmate.sync.mdblist</source>
+    </extension>
+</addon>
+<addon id="script.module.duskmate.sync.tvdb" version="1.0.3.2" name="Duskmate Sync - TVDb" provider-name="jurialmunkey / Duskmate">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+        <import addon="script.module.duskmate.common" version="0.2.39.1"/>
+        <import addon="plugin.video.duskmate" version="6.21.5.7"/>
+    </requires>
+    <extension point="xbmc.python.script" library="resources/script.py"/>
+    <extension point="xbmc.python.module" library="resources/lib"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">TVDb awards and genre browsing for Duskmate</summary>
+        <description lang="en_GB">TVDb awards and genre browsing, API access and settings for the Duskmate helper.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+        <source>https://github.com/wildcat2020/script.module.duskmate.sync.tvdb</source>
+    </extension>
 </addon>
 </addons>
