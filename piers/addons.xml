@@ -245,7 +245,7 @@ v1.3.2 (2026-11-01)
     </extension>
 </addon>
 <addon id="script.duskmate.backup"
-    name="Duskmate Backup" version="0.1.3" provider-name="Duskmate; based on robweber/xbmcbackup">
+    name="Duskmate Backup" version="0.1.4" provider-name="Duskmate; based on robweber/xbmcbackup">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="script.module.dateutil" version="2.8.0" />
