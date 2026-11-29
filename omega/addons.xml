@@ -37,7 +37,7 @@
 </addon>
 <addon id="script.duskmate.installer"
        name="Duskmate Installer"
-       version="1.0.21"
+       version="1.0.22"
        provider-name="Duskmate">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -424,7 +424,7 @@ Encrypted device move and full Kodi recovery through the Duskmate service.
         <source>https://github.com/wildcat2020/script.module.duskmate.sync.tvdb</source>
     </extension>
 </addon>
-<addon id="skin.duskmate" version="0.3.8" name="Duskmate" provider-name="Duskmate (based on Estuary by phil65, Ichabod Fletchman)">
+<addon id="skin.duskmate" version="0.3.9" name="Duskmate" provider-name="Duskmate (based on Estuary by phil65, Ichabod Fletchman)">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 	</requires>
