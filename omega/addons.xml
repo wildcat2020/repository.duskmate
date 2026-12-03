@@ -2,24 +2,24 @@
 <addons>
 <addon id="repository.duskmate"
        name="Duskmate Add-on Repository"
-       version="1.0.75"
+       version="1.0.76"
        provider-name="Duskmate">
   <requires>
     <import addon="xbmc.addon" version="12.0.0"/>
   </requires>
   <extension point="xbmc.addon.repository">
     <dir minversion="21.0.0" maxversion="21.89.999">
-      <info>https://wildcat2020.github.io/repository.duskmate/omega/addons.xml.gz</info>
-      <checksum verify="sha256">https://wildcat2020.github.io/repository.duskmate/omega/addons.xml.gz.sha256</checksum>
-      <datadir>https://wildcat2020.github.io/repository.duskmate/omega/zips</datadir>
-      <artdir>https://wildcat2020.github.io/repository.duskmate/omega/zips</artdir>
+      <info>https://kodi.duskmate.tv/omega/addons.xml.gz</info>
+      <checksum verify="sha256">https://kodi.duskmate.tv/omega/addons.xml.gz.sha256</checksum>
+      <datadir>https://kodi.duskmate.tv/omega/zips</datadir>
+      <artdir>https://kodi.duskmate.tv/omega/zips</artdir>
       <hashes>sha256</hashes>
     </dir>
     <dir minversion="21.90.0">
-      <info>https://wildcat2020.github.io/repository.duskmate/piers/addons.xml.gz</info>
-      <checksum verify="sha256">https://wildcat2020.github.io/repository.duskmate/piers/addons.xml.gz.sha256</checksum>
-      <datadir>https://wildcat2020.github.io/repository.duskmate/piers/zips</datadir>
-      <artdir>https://wildcat2020.github.io/repository.duskmate/piers/zips</artdir>
+      <info>https://kodi.duskmate.tv/piers/addons.xml.gz</info>
+      <checksum verify="sha256">https://kodi.duskmate.tv/piers/addons.xml.gz.sha256</checksum>
+      <datadir>https://kodi.duskmate.tv/piers/zips</datadir>
+      <artdir>https://kodi.duskmate.tv/piers/zips</artdir>
       <hashes>sha256</hashes>
     </dir>
   </extension>
@@ -245,9 +245,9 @@ v1.3.2 (2026-11-01)
     </extension>
 </addon>
 <addon id="script.duskmate.backup"
-    name="Duskmate Backup" version="0.1.9" provider-name="Duskmate; based on robweber/xbmcbackup">
+    name="Duskmate Backup" version="0.1.12" provider-name="Duskmate; based on robweber/xbmcbackup">
   <requires>
-    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="xbmc.python" version="3.0.1"/>
     <import addon="script.module.dateutil" version="2.8.0" />
     <import addon="script.module.future" version="0.18.2+matrix.1" />
     <import addon="script.module.dropbox" version="10.3.1" />
@@ -261,14 +261,13 @@ v1.3.2 (2026-11-01)
   <extension point="xbmc.addon.metadata">
     <platform>all</platform>
     <license>MIT</license>
-    <forum>https://forum.kodi.tv/showthread.php?tid=129499</forum>
     <source>https://github.com/wildcat2020/script.duskmate.backup</source>
     <assets>
     	<icon>resources/images/icon.png</icon>
 		<fanart>resources/images/fanart.jpg</fanart>
     </assets>
-    <news>Duskmate Backup 0.1.0
-Encrypted device move and full Kodi recovery through the Duskmate service.
+    <news>Duskmate Backup 0.1.12
+Prepared as a settings and recovery utility for Kodi's official add-on repository. It contains no media helper, scraper, player pack or third-party repository installer.
 </news>
     <summary lang="ar_SA">إنسخ إحتياطياً قاعده بيانات إكس بى إم سى وملفات اﻹعدادات فى حاله وقوع إنهيار مع إمكانيه اﻹسترجاع</summary>
     <summary lang="bg_BG">Добавката може да създава резервни копия и възстановява базата данни и настройките на Kodi, в случай на срив или повреда на файловете.</summary>

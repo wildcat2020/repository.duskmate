@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="repository.duskmate"
        name="Duskmate Add-on Repository"
-       version="1.0.75"
+       version="1.0.76"
        provider-name="Duskmate">
   <requires>
     <import addon="xbmc.addon" version="12.0.0"/>
   </requires>
   <extension point="xbmc.addon.repository">
     <dir minversion="21.0.0" maxversion="21.89.999">
-      <info>https://wildcat2020.github.io/repository.duskmate/omega/addons.xml.gz</info>
-      <checksum verify="sha256">https://wildcat2020.github.io/repository.duskmate/omega/addons.xml.gz.sha256</checksum>
-      <datadir>https://wildcat2020.github.io/repository.duskmate/omega/zips</datadir>
-      <artdir>https://wildcat2020.github.io/repository.duskmate/omega/zips</artdir>
+      <info>https://kodi.duskmate.tv/omega/addons.xml.gz</info>
+      <checksum verify="sha256">https://kodi.duskmate.tv/omega/addons.xml.gz.sha256</checksum>
+      <datadir>https://kodi.duskmate.tv/omega/zips</datadir>
+      <artdir>https://kodi.duskmate.tv/omega/zips</artdir>
       <hashes>sha256</hashes>
     </dir>
     <dir minversion="21.90.0">
-      <info>https://wildcat2020.github.io/repository.duskmate/piers/addons.xml.gz</info>
-      <checksum verify="sha256">https://wildcat2020.github.io/repository.duskmate/piers/addons.xml.gz.sha256</checksum>
-      <datadir>https://wildcat2020.github.io/repository.duskmate/piers/zips</datadir>
-      <artdir>https://wildcat2020.github.io/repository.duskmate/piers/zips</artdir>
+      <info>https://kodi.duskmate.tv/piers/addons.xml.gz</info>
+      <checksum verify="sha256">https://kodi.duskmate.tv/piers/addons.xml.gz.sha256</checksum>
+      <datadir>https://kodi.duskmate.tv/piers/zips</datadir>
+      <artdir>https://kodi.duskmate.tv/piers/zips</artdir>
       <hashes>sha256</hashes>
     </dir>
   </extension>

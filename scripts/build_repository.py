@@ -119,7 +119,7 @@ def build(root, installer, helper, trakt, upnext, backup, providers, skin, depen
         '<!doctype html><meta charset="utf-8"><title>Duskmate repository</title>'
         '<h1>Duskmate Kodi repository</h1>'
         f'<p><a href="{repo_id}-{repo_version}.zip">Install {repo_id} {repo_version}</a></p>'
-        '<p>This repository contains no player packs or streaming-provider add-ons.</p>\n',
+        '<p>This gated repository contains Duskmate optional Kodi components. It is not linked from Google Play.</p>\n',
         encoding='utf-8',
     )
 

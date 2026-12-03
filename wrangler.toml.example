@@ -1,0 +1,9 @@
+name = "duskmate-kodi-repository"
+compatibility_date = "2026-11-27"
+pages_build_output_dir = "."
+
+# Prepare only. The owner creates and binds this Analytics Engine dataset before deployment.
+# It stores aggregate add-on/version/channel counters and no request or user identifier.
+[[analytics_engine_datasets]]
+binding = "KODI_DOWNLOADS"
+dataset = "duskmate_kodi_downloads"
